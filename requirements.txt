@@ -1,0 +1,21 @@
+# eKYC Verification Pipeline — pinned to the tested working set (Python 3.11)
+
+# OCR
+paddlepaddle==2.6.2
+paddleocr==2.7.3
+
+# Face matching
+deepface==0.0.93
+tensorflow==2.13.1
+
+# Shared foundations — the peace treaty between Paddle, TF and Streamlit
+protobuf==3.20.3
+numpy==1.24.3
+pandas==2.0.3
+typing_extensions>=4.10
+
+# Imaging / UI
+opencv-python>=4.8,<5
+streamlit>=1.32
+
+torch

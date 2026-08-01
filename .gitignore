@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Model weight caches — downloaded on first run, never committed
+# (~/.paddleocr and ~/.deepface live outside the repo, but belt-and-braces)
+.paddleocr/
+.deepface/
+*.h5
+*.pth
+*.tar
+
+# IDE / OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Streamlit local config
+.streamlit/
+
+# Local experiments / scratch outputs
+scratch/
+outputs/
+*.log
